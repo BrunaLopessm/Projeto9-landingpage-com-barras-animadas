@@ -1,0 +1,98 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#4f74d9;
+}
+
+.container{
+background:#eee;
+padding:40px;
+border-radius:10px;
+width:500px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.skill{
+margin-bottom:30px;
+}
+
+.skill h3{
+margin-bottom:10px;
+color:#333;
+}
+
+.barra{
+width:100%;
+height:10px;
+background:#ccc;
+border-radius:10px;
+position:relative;
+}
+
+.progresso{
+height:100%;
+background:#4f74d9;
+border-radius:10px;
+position:relative;
+width:0;
+animation-duration:2s;
+animation-fill-mode:forwards;
+}
+
+.progresso span{
+position:absolute;
+right:-20px;
+top:-30px;
+background:#4f74d9;
+color:white;
+font-size:12px;
+padding:3px 6px;
+border-radius:4px;
+}
+
+/* animações */
+
+.html{
+animation-name:html;
+}
+
+.css{
+animation-name:css;
+}
+
+.js{
+animation-name:js;
+}
+
+.node{
+animation-name:node;
+}
+
+@keyframes html{
+from{width:0;}
+to{width:90%;}
+}
+
+@keyframes css{
+from{width:0;}
+to{width:70%;}
+}
+
+@keyframes js{
+from{width:0;}
+to{width:50%;}
+}
+
+@keyframes node{
+from{width:0;}
+to{width:30%;}
+}
